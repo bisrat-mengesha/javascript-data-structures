@@ -31,7 +31,7 @@ export class LinkedList {
   }
 
   insertAt(index, value) {
-    if (index < 0  index > this.#size) {
+    if (index < 0  || index > this.#size) {
       return false;
     }
     if (index === 0) {
@@ -47,7 +47,7 @@ export class LinkedList {
   }
 
   removeAt(index) {
-    if (index < 0  index >= this.#size) {
+    if (index < 0 || index >= this.#size) {
       return undefined;
     }
     let removed = this.#head;
