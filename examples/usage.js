@@ -1,0 +1,40 @@
+import { Stack, Queue, LinkedList } from '../src/index.js';
+
+console.log('--- Stack ---');
+const stack = new Stack();
+stack.push(10);
+stack.push(20);
+stack.push(30);
+console.log('Top:', stack.peek());
+console.log('Removed:', stack.pop());
+console.log('Size:', stack.size());
+stack.clear();
+console.log('Empty:', stack.isEmpty());
+
+console.log('--- Queue ---');
+const queue = new Queue();
+queue.enqueue('A');
+queue.enqueue('B');
+queue.enqueue('C');
+console.log('Front:', queue.front());
+console.log('Rear:', queue.rear());
+console.log('Removed:', queue.dequeue());
+console.log('Size:', queue.size());
+queue.clear();
+console.log('Empty:', queue.isEmpty());
+
+console.log('--- Linked List ---');
+const list = new LinkedList();
+list.append(20);
+list.append(40);
+list.prepend(10);
+list.insertAt(2, 30);
+console.log('List:', list.toArray());
+console.log('Item at position 1:', list.get(1));
+console.log('Position of 30:', list.find(30));
+list.remove(10);
+list.removeAt(0);
+console.log('After removing:', list.toArray());
+console.log('Size:', list.size());
+list.clear();
+console.log('Empty:', list.isEmpty());
