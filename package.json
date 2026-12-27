@@ -1,0 +1,13 @@
+{
+  "name": "javascript-data-structures",
+  "version": "1.0.0",
+  "description": "A library with Stack, Queue and Linked List",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node examples/usage.js"
+  },
+  "keywords": ["stack", "queue", "linked-list", "data-structures"],
+  "author": "Bisrat Mengesha and Elbethel Mulugeta",
+  "license": "MIT"
+}
