@@ -34,7 +34,7 @@ export class LinkedList {
     const result = [];
     let current = this.#head;
     while (current !== null) {
-      result.push(current.value);
+      result.push(current.data);
       current = current.next;
     }
     return result;
